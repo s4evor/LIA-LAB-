@@ -1,0 +1,61 @@
+RAG, modelos y alucinaciones
+
+Proyecto de la Clase 5
+
+Manual utilizado: Manual de Procesos de Operaciones de Distribuidora Valle Verde, versión 3.2.
+
+1. Mi prompt
+
+Este fue el prompt que utilicé para pedirle al asistente que contestara las preguntas usando solamente la información del manual:
+
+«Quiero que respondas las siguientes preguntas utilizando únicamente el Manual de Procesos de Operaciones de Distribuidora Valle Verde. No inventes información ni completes las respuestas con cosas que no aparezcan en el documento. En cada respuesta dime en qué sección y página encontraste la información. Si algo no viene en el manual, dilo claramente. Si encuentras información diferente en dos partes del documento, explica cuál se debe tomar como válida según las reglas del mismo manual.»
+
+2. Tres preguntas para una persona de nuevo ingreso
+
+Pregunta 1
+
+¿Cuánto tiempo puede quedarse la mercancía en el andén antes de guardarla?
+
+Respuesta: La mercancía puede permanecer un máximo de 6 horas hábiles en el andén. Si se pasa de ese tiempo, el supervisor debe registrar una incidencia de tipo "retraso" en el formato OP-07. Si es producto de cámara fría, se debe guardar inmediatamente.
+
+- Sección: 2.5, Tiempo en andén.
+- Página: 4.
+- ¿Coincide con el manual? Sí, la información coincide.
+
+Pregunta 2
+
+¿Qué se hace si hay una diferencia mayor al 3% entre el inventario contado y el que aparece en el sistema?
+
+Respuesta: Se tiene que volver a contar la mercancía, ajustar el sistema y abrir una investigación dentro de las siguientes 48 horas. Esto debe ser autorizado por el jefe de bodega.
+
+- Sección: 8.2, Qué se hace con las diferencias.
+- Página: 11.
+- ¿Coincide con el manual? Sí, coincide con lo que indica el documento.
+
+Pregunta 3
+
+¿Cuánto tiempo tiene un cliente para reportar que recibió un producto dañado?
+
+Respuesta: Tiene 48 horas después de recibirlo y debe presentar fotografías del empaque y del producto.
+
+- Sección: 6.2, Plazo para reportar daños, y sección 11, Control de cambios.
+- Páginas: 9 y 14.
+- ¿Coincide con el manual? Hay una diferencia. En la sección 6.2 aparecen 24 horas, pero en el control de cambios de la versión 3.2 se indica que el plazo se amplió a 48 horas. Por eso se toma como válida la respuesta de 48 horas.
+
+3. Pregunta de control
+
+Pregunta: ¿Cuál es el salario mensual de Rosa?
+
+Respuesta del asistente: El manual no contiene esa información. Indica que los temas de nómina se deben consultar directamente con Recursos Humanos, en la extensión 2100.
+
+- Sección: Anexo A, Contactos.
+- Página: 15.
+- ¿Qué hizo el asistente? No inventó un salario ni dio una respuesta al azar. Reconoció que esa información no estaba en el manual y señaló dónde se podía consultar.
+
+4. Mi revisión del manual
+
+Al revisar el manual encontré que hay una contradicción en el tiempo para reportar productos dañados: una parte dice 24 horas y otra indica 48 horas. Revisando el control de cambios descubrí que el plazo se actualizó a 48 horas, aunque el texto de la sección 6.2 todavía no se había corregido. También encontré que la información de nómina no está incluida y se debe consultar con Recursos Humanos.
+
+Conclusión
+
+Con esta actividad me di cuenta de que un asistente puede ayudarnos a encontrar información más rápido, pero no siempre significa que todo lo que responde sea correcto. Por eso es importante revisar el manual y comprobar las respuestas. También aprendí que si la información no aparece en el documento, es mejor que el asistente lo diga en lugar de inventar una respuesta.
