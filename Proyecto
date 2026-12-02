@@ -1,0 +1,133 @@
+1. Flujo de automatización (Plantilla 6.1)
+
+Disparador
+
+Se corre cada lunes a las 9:05 am (5 minutos después de la fecha límite para que los vendedores entreguen sus reportes). O bien, cuando ya se han entregado los 3 reportes en la carpeta correspondiente.
+
+Registro
+
+Se toman los reportes de ventas de los 3 vendedores de la semana pasada (L-D). Los vendedores envían sus reportes de forma distinta:
+
+-Beto: Hoja de cálculo.
+
+-Carla: Mensaje.
+
+-Mauricio: Correo electrónico.
+
+También se tienen en cuenta las reglas que definen el negocio. Los vendedores tienen por meta 60 mil pesos y el total del equipo tiene por meta 180 mil.
+
+Decisión
+
+La IA analiza los reportes de los vendedores. Solo los pedidos con estatus de Facturado.
+
+Solo se toman en cuenta los pedidos de la semana que se está analizando.
+
+Si viene en miles se pasa a pesos enteros. Por ejemplo 24.5 pasa a 24,500 pesos.
+
+También se eliminan los pedidos que están cancelados. Así como las cotizaciones. Los pedidos que están en proceso de cierre. Los folios duplicados (solamente se deja uno).
+
+Una vez hecho esto se calculan las ventas de cada vendedor y el cumplimiento de cada uno. También se calcula el total del equipo.
+
+Casos que se mandan a Ana
+
+Existen algunos casos que no pueden ser resueltos por la IA y deben ser chequeados por Ana.
+
+Por ejemplo si no se ha entregado el reporte a las 9:05. Si falta información. No está claro si está facturado.
+
+También se deben checar los folios duplicados que tengan distintas cantidades o clientes. Puede haber un problema de captura.
+
+Respuesta
+
+La IA arma un esquema preliminar de cómo va a ser el reporte semanal. En él aparece una tabla con resultados. También se muestran los cumplimientos de cada uno. El total del equipo. Y los que se han excluido.
+
+También se añade una parte de alertas en la que se muestran los datos que hay que confirmar.
+
+Este borrador es el que se envía (solo a Ana) a las 9:15 am. No se envía directamente al Director Comercial. Es importante porque puede haber malos entendidos de la IA que lleven a errores en los datos finales.
+
+Ana comprueba los datos. Y si están bien da el visto bueno para el envío oficial (antes de las 11:00 am).
+
+Evidencia
+
+Se hace una bitácora semanal. En ella se muestra la información original. Los cálculos que se hacen. Los que se eliminan (y el motivo).
+
+Ana comprueba esta información todos los lunes (entre las 9:15 y 10:30) para asegurarse de que los resultados son correctos y dar el visto bueno.
+
+2. Lo que no delegaría y por qué.
+
+La aprobación y el envío final al Director Comercial.
+
+No se deja totalmente en manos de la IA. Es Ana quien es responsable de entregar los datos oficiales. Es mejor que haya una persona que revise los datos antes de pasarlos a dirección. Para evitar problemas de malos entendidos.
+
+La aclaración de datos incompletos.
+
+Por ejemplo si un vendedor no pone los folios o no dice si está facturado. En estos casos Ana debe preguntar directamente al vendedor. No puede suponer o inventar datos.
+
+La revisión del desempeño de los vendedores.
+
+Tampoco se deja en manos de la IA la retroalimentación al equipo. No es solo una cuestión numérica. Ana debe hablar con aquellos vendedores que no han cumplido su meta. Buscar cómo mejorar.
+
+También es buena idea que se les pida que entreguen el reporte en un mismo formato.
+
+Las decisiones sobre ventas que todavía no se cierran.
+
+Por ejemplo los 33,000 de Hoteles del Valle. Aunque es una cantidad importante no se pueden sumar a las ventas facturadas. Ana decide si es conveniente comentar al director que hay una venta pendiente de cierre.
+
+3. Prueba con los reportes de este lunes.
+
+Para probar que funciona se han usado los reportes de este lunes. Se han aplicado las reglas que hemos comentado.
+
+Datos recibidos:
+
+Reporte de Beto Ríos: 68,100. Dentro de éstos hay un pedido cancelado de 9,500 (folio F-1044).
+
+Reporte de Carla Núñez: 91,800. Hay un folio duplicado (F-2211) por 22,500.
+
+Reporte de Mauricio Pérez: Ha puesto los datos en miles. Tiene 2 ventas facturadas (24.5 y 17.2). Hay una venta en proceso de cierre (33.0).
+
+Resultado tras revisar:
+
+Vendedor | Ventas válidas | Meta | Cumplimiento
+
+Beto Ríos | $58,600 | $60,000 | 97.7%
+
+Carla Núñez | $69,300 | $60,000 | 115.5%
+
+Mauricio Pérez | $41,700 | $60,000 | 69.5%
+
+Total del equipo | $169,600 | $180,000 | 94.2%
+
+Qué se ha excluido:
+
+Beto Ríos: Se ha quitado 9,500 (folio F-1044). Pedido cancelado.
+
+Carla Núñez: Se han quitado 22,500. Folio F-2211 duplicado (se deja uno).
+
+Mauricio Pérez: Se han quitado 33,000 (Hoteles del Valle). Venta en proceso de cierre.
+
+Total de lo excluido: 65,000.
+
+Alertas para Ana:
+
+En el caso de Carla no está explícitamente indicado que están facturadas. Hay que confirmar.
+
+En el caso de Mauricio no ha puesto los folios de sus 2 ventas facturadas. Hay que pedirlos.
+
+4. Revisión de los resultados.
+
+Comparando los datos totales que han enviado los vendedores con los datos que hay en los registros individuales se detectan varios puntos que pueden influir en el resultado final.
+
+Los 3 vendedores han reportado un total de 234,600. Pero no todo es válido.
+
+En el caso de Beto hay un pedido cancelado (9,500). En el de Carla hay un folio duplicado (22,500). En el de Mauricio hay una venta en proceso de cierre (33,000).
+
+Además Mauricio ha puesto los datos en miles. Y no ha puesto los folios de sus facturas.
+
+Corrigiendo estos puntos se ha confirmado con Carla que efectivamente sus 3 folios diferentes están facturados. También se han pedido los folios que faltaban a Mauricio.
+
+Tras esto se ha obtenido un total de 169,600 en ventas válidas. Con un cumplimiento del 94.2% de la meta del equipo.
+
+Esta prueba muestra cómo la automatización puede ayudar a ahorrarnos tiempo en la revisión de los reportes. Pero también muestra que no podemos fiarnos del 100% de lo que hace la IA. Siempre tenemos que revisar los datos importantes y dar nuestro visto bueno antes de enviar.
+
+Descripción del proyecto para DEV.F
+
+Se ha diseñado un flujo de automatización para revisar y agrupar los reportes semanales de ventas de una empresa. Se revisan los datos y se calculan las metas. Se eliminan los registros incorrectos. Se muestran alertas en caso de falta de información. Se ha probado con los reportes de los vendedores. Se muestra la importancia de revisar y aprobar la información.
